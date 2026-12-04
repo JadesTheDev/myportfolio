@@ -327,20 +327,13 @@ p {
 
 .hero-copy h1 span {
   display: block;
+}
 
-  background: linear-gradient(
-    90deg,
-    #6e7af0 0%,
-    #a6a3e8 28%,
-    #ddb7eb 43%,
-    #f1b3a3 60%,
-    #e78a6e 78%,
-    #f6c46a 100%
-  );
-
+.hero-copy h1 span,
+.tickets-intro h1 span {
+  background: linear-gradient(90deg, #a6a3e8, #ddb7eb, #e78a6e, #f6c46a);
   -webkit-background-clip: text;
   background-clip: text;
-
   color: transparent;
 }
 
