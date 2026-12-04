@@ -1673,9 +1673,6 @@ textarea {
 }
 
 
-/* SDC355: visitor welcome beside the existing brand */
-#visitor-welcome { font-weight: 500; color: var(--plum); margin-left: .3rem; }
-
 /* Keep project demos clickable while exposing separate source links. */
 .project-reserve-grid .project-github-link {
   position: relative;
@@ -1711,76 +1708,3 @@ textarea {
   color: var(--ink);
   font-weight: 700;
 }
-
-/* SDC355 2.9 temporary coursework additions: remove after grading. */
-.course-theme-control {display:flex;align-items:center;gap:.45rem;font-size:.8rem;color:var(--ink);cursor:pointer;white-space:nowrap}
-.course-theme-control input {accent-color:var(--violet)}
-.technical-skills {padding-left:1.35rem;line-height:1.85;color:var(--ink-soft)}
-.skills-list-title {font-size:1.1rem;margin-bottom:.4rem}
-.featured-content {display:grid;gap:1rem}
-.featured-resource {padding:1.5rem}
-.featured-resource[hidden] {display:none!important}
-body.course-light {
-  --ink:#202337;--ink-soft:#41465c;--paper:#f8f6fc;--paper-2:#eeebf6;
-  --navy:#2e345d;--plum:#754178;--violet:#5146b4;--coral:#a74457;--gold:#795313;
-  --line:rgba(36,35,65,.18);--shadow:0 18px 45px rgba(40,32,65,.12);
-  --glow-lavender:rgba(172,150,233,.26);--glow-gold:rgba(235,196,117,.24);
-  background-color:#f8f6fc;color:var(--ink);
-}
-body.course-light .content-card,body.course-light .project-card,body.course-light .contact-form,
-body.course-light .about-details,body.course-light .site-header {background-color:var(--paper-2);color:var(--ink)}
-body.course-light input:not([type=checkbox]),body.course-light textarea,body.course-light select {
-  background:#fff;color:#202337;border-color:rgba(36,35,65,.22)
-}
-body.course-light a {color:var(--violet)}
-
-/* SDC355 2.9 visual fixes: accessible temporary light mode and skills card. */
-.coursework-skills-section {padding-top:0;padding-bottom:1.5rem}
-.coursework-skills-card {padding:1.5rem 2rem}
-.coursework-skills-card h2 {margin:0 0 .3rem}
-.coursework-skills-card p {margin:.2rem 0 1rem;color:var(--ink-soft)}
-.technical-skills {display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:.45rem 1.5rem;margin:0;padding-left:1.25rem}
-body.course-light {
- --ink:#242337;--ink-soft:#48465d;--paper:#faf8ff;--paper-2:#f0ecf8;
- --glow-lavender:rgba(193,170,234,.30);--glow-gold:rgba(246,216,164,.22);
- --glow-blue:rgba(126,146,233,.12);--glow-coral:rgba(240,174,159,.12);
- --glow-violet:rgba(180,168,229,.16);
- background:
- radial-gradient(circle at 86% 8%,var(--glow-lavender),transparent 30rem),
- radial-gradient(circle at 10% 30%,var(--glow-gold),transparent 28rem),
- radial-gradient(circle at 67% 43%,var(--glow-blue),transparent 24rem),
- linear-gradient(180deg,#fbfaff 0%,#f1eff9 55%,#ece9f5 100%);
- background-attachment:fixed;
- color:var(--ink);
-}
-body.course-light .site-header {background:transparent;color:var(--ink)}
-body.course-light .site-nav a {color:var(--ink-soft)}
-body.course-light .site-nav a:hover,body.course-light .site-nav a[aria-current="page"] {background:rgba(81,70,180,.12);color:#29234d}
-body.course-light h1,body.course-light h2,body.course-light h3,body.course-light p,
-body.course-light .eyebrow,body.course-light .brand,body.course-light .course-theme-control,
-body.course-light .footer-review-notice strong {color:var(--ink)}
-body.course-light .content-card,body.course-light .project-card,body.course-light .about-copy,
-body.course-light .work-card,body.course-light .contact-form {background:#fff;color:var(--ink);border-color:rgba(36,35,65,.14)}
-body.course-light .site-footer,body.course-light .site-footer p,body.course-light .footer-copyright {color:var(--ink-soft)}
-body.course-light .button-primary {background:#5046ad;color:#fff}
-body.course-light .button-secondary {color:#39336e;border-color:rgba(57,51,110,.25)}
-body.course-light .brand-mark {color:#fff}
-body.course-light .project-card a,body.course-light .featured-resource a {color:#443a94}
-body.course-light .project-card .project-github-link {color:#443a94}
-body.course-light .about-details {background:transparent;color:var(--ink)}
-body.course-light .about-details summary {color:#443a94}
-
-/* SDC355 PA 4.6: subtle previous-visit message under the existing greeting. */
-.visit-tracking-message { display:block; white-space:pre-line; margin-top:.15rem; color:#d6a4d4; font-size:.73rem; font-weight:500; letter-spacing:0; line-height:1.35; }
-
-/* SDC355 Project 4.8: modal and visible completed-feature label. */
-.course-progress-label { color: #d6a4d4; font-size: .8rem; font-weight: 600; }
-.course-modal-backdrop[hidden] { display: none; }
-.course-modal-backdrop { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 1.25rem; background: rgba(10, 12, 23, .74); }
-.course-modal { width: min(100%, 480px); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid rgba(255,255,255,.2); background: #242636; color: var(--ink); box-shadow: 0 24px 70px rgba(0,0,0,.5); }
-.course-modal h2 { font-size: 1.65rem; }
-.course-modal p { margin: 1rem 0 1.5rem; color: var(--ink-soft); }
-
-/* SDC355 4.8: center the work-in-progress modal content. */
-.course-modal { text-align: center; margin: auto; }
-.course-modal-backdrop { align-items: center; justify-items: center; }

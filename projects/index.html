@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Projects | Jade Powell</title>
 
-    <link rel="stylesheet" href="../assets/styles.css?v=20261014-human-review" />
+    <link rel="stylesheet" href="../assets/styles.css?v=20261204-portfolio" />
 
     <style>
         /* From the Farm */
@@ -121,11 +121,6 @@
             <a href="../contact/">Contact</a>
         </nav>
 
-        <!-- SDC355 2.9 Coursework Theme Toggle -->
-        <label class="course-theme-control">
-            <input type="checkbox" id="dark-mode-toggle" checked />
-            Dark Mode
-        </label>
     </header>
 
     <!-- Main Content -->
@@ -216,8 +211,62 @@
                     </div>
                 </article>
 
-                <!-- SDC355 5.9: project objects render into this grid on page load. -->
-                <div id="dynamic-projects" class="dynamic-projects-slot" style="display: contents;"></div>
+                <!-- Island Survival Simulator -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <img
+                            src="../assets/island-preview.png"
+                            alt="An island with palm trees rendered in colored ASCII characters"
+                        />
+                    </div>
+                    <div class="project-body">
+                        <h3>Island Survival Simulator</h3>
+                        <p>
+                            A playable survival simulation centered on managing
+                            hunger, thirst, energy, shelter, fire, and illness
+                            across ten days.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">C#</span>
+                            <span class="tag">Game Logic</span>
+                            <span class="tag">Simulation</span>
+                        </div>
+                        <div class="project-actions">
+                            <a class="card-primary-link" href="./Island%2520Survival%2520Simulator.zip" download>
+                                Download build ↓
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Academic Projects -->
+                <article class="project-card academic-card">
+                    <div class="project-media">
+                        <img
+                            src="../assets/academic-preview.png"
+                            alt="Academic project directory organized by course"
+                        />
+                    </div>
+                    <div class="project-body">
+                        <p class="eyebrow">Coursework archive</p>
+                        <h3>Academic Projects</h3>
+                        <p>Browse my coursework, assignments, source code, and demos by course.</p>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">C#</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Web</span>
+                        </div>
+                        <div class="project-actions">
+                            <a
+                                class="card-primary-link"
+                                href="https://jadesthedev.github.io/academic_projects/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >Browse academic projects ↗</a>
+                        </div>
+                    </div>
+                </article>
 
             </div>
 
@@ -329,65 +378,41 @@
                     </div>
                 </article>
 
-                <!-- SDC355 5.9: dynamically rendered additional project. -->
-                <div id="dynamic-reserve-projects" style="display: contents;"></div>
+                <!-- Trailer Hunt -->
+                <article class="project-card trailer-card">
+                    <div class="project-media">
+                        <img
+                            src="../assets/trailer-hunt-thumbnail.png"
+                            alt="Trailer Hunt emblem with a cargo trailer beneath a crescent moon."
+                            loading="lazy"
+                        />
+                    </div>
+                    <div class="project-body">
+                        <h3>Trailer Hunt</h3>
+                        <p>
+                            A trailer-search project for my future tiny house,
+                            with listing filters, favorites, and links to search
+                            multiple marketplaces.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Search Tools</span>
+                        </div>
+                        <div class="project-actions">
+                            <a class="card-primary-link" href="https://jadesthedev.github.io/Trailer-Hunt/" target="_blank" rel="noopener noreferrer">
+                                Visit website ↗
+                            </a>
+                            <a class="project-github-link" href="https://github.com/JadesTheDev/Trailer-Hunt" target="_blank" rel="noopener noreferrer">
+                                GitHub ↗
+                            </a>
+                        </div>
+                    </div>
+                </article>
 
             </div>
         </section>
 
-        <!-- Featured Content -->
-        <section class="section featured-content" aria-labelledby="featured-content-title">
-            <h2 id="featured-content-title">Featured Content</h2>
-
-            <!-- University Resources -->
-            <div id="university-resources" class="content-card featured-resource" hidden>
-                <h3>University Resources</h3>
-                <p>Explore my program and university resources.</p>
-                <a href="https://www.ecpi.edu/programs" target="_blank" rel="noopener noreferrer">
-                    ECPI University Programs ↗
-                </a>
-            </div>
-
-            <!-- Personal Projects -->
-            <div id="personal-projects" class="content-card featured-resource" hidden>
-                <h3>Personal Projects</h3>
-                <p>
-                    Explore the projects already featured above,
-                    including my web applications and interactive demos.
-                </p>
-                <a href="#current-work">Browse my personal projects ↑</a>
-            </div>
-
-            <!-- Bill of Rights and Historical Education -->
-            <div id="rights-history" class="content-card featured-resource">
-                <h3>The Bill of Rights &amp; Recently Deleted History</h3>
-
-                <p>
-                    Explore the first ten amendments to the United States
-                    Constitution through an interactive JavaScript project,
-                    alongside Extra History's Recently Deleted History video series.
-                </p>
-
-                <div class="featured-links">
-                    <a
-                        href="https://jadesthedev.github.io/academic_projects/SDC355/3.3_elements/Elements.html"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Explore the Bill of Rights ↗
-                    </a>
-
-                    <a
-                        href="https://youtube.com/playlist?list=PLhyKYa0YJ_5BdCf-5YkmYvBDBiGPnq1MT"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Watch Recently Deleted History ↗
-                    </a>
-                </div>
-            </div>
-
-        </section>
     </main>
 
     <!-- Footer -->
@@ -449,7 +474,5 @@
 
     <!-- Scripts -->
     <script src="../assets/orbs.js"></script>
-    <script src="../assets/course-5-9.js" defer></script>
-    <script src="../assets/course-2-9.js" defer></script>
 </body>
 </html>

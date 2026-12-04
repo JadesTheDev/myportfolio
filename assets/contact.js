@@ -8,31 +8,6 @@
   const status = document.querySelector("#contact-status");
   let sending = false;
 
-  // SDC355 4.4: save the entered email only when the visitor opts in.
-  const emailField = form.elements.namedItem("email");
-  const rememberEmail = document.querySelector("#remember-email");
-  const cookieStatus = document.querySelector("#email-cookie-status");
-  const saveEmailCookie = () => {
-    if (!rememberEmail.checked) return;
-    const email = emailField.value.trim();
-    if (!emailField.validity.valid || !email) {
-      cookieStatus.textContent = "Enter a valid email address to save it.";
-      return;
-    }
-    document.cookie = "userEmail=" + encodeURIComponent(email) + "; Max-Age=604800; Path=/; SameSite=Lax; Secure";
-    cookieStatus.textContent = "Email saved in a cookie on this device: " + email;
-  };
-  rememberEmail.addEventListener("change", () => {
-    if (rememberEmail.checked) {
-      saveEmailCookie();
-    } else {
-      document.cookie = "userEmail=; Max-Age=0; Path=/; SameSite=Lax; Secure";
-      cookieStatus.textContent = "Saved email cookie cleared.";
-    }
-  });
-  emailField.addEventListener("change", saveEmailCookie);
-
-
   /* -------------------------------
      Preselect the inquiry from Support page links
      ------------------------------- */
@@ -72,8 +47,6 @@
     form.setAttribute("aria-busy", "true");
     status.dataset.state = "sending";
     status.textContent = "Sending your message…";
-    // SDC355 3.9: the sending status stays visible for at least 2.5 seconds.
-    const minimumWait = new Promise((resolve) => setTimeout(resolve, 2500));
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 20000);
 
@@ -99,12 +72,10 @@
               : "Your message could not be sent. Please try again later."),
         );
       }
-      await minimumWait;
       form.reset();
       status.dataset.state = "success";
       status.textContent = `Thank you, ${visitorName}! Your message has been sent!`;
     } catch (error) {
-      await minimumWait;
       status.dataset.state = "error";
       status.textContent =
         error.name === "AbortError"
