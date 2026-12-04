@@ -1538,6 +1538,8 @@ textarea {
    Page gradients: shared palette, individual emphasis
    ------------------------------- */
 
+.home-page,
+.tickets-page,
 .projects-page {
   --glow-lavender: rgba(221, 183, 235, 0.22);
   --glow-gold: rgba(246, 196, 106, 0.08);
