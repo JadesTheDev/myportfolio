@@ -330,7 +330,8 @@ p {
 }
 
 .hero-copy h1 span,
-.tickets-intro h1 span {
+.tickets-intro h1 span,
+.heading-gradient {
   background: linear-gradient(90deg, #a6a3e8, #ddb7eb, #e78a6e, #f6c46a);
   -webkit-background-clip: text;
   background-clip: text;
