@@ -50,6 +50,7 @@
 }
 
 html {
+  background-color: #151722;
   scroll-behavior: smooth;
 }
 
@@ -58,61 +59,7 @@ body {
   min-height: 100vh;
   color: var(--ink);
 
-  background:
-
-    /* =========================================================
-       ORIGINAL ORB #1
-       Lavender — unchanged
-       ========================================================= */
-    radial-gradient(
-      circle at var(--orb1-x) var(--orb1-y),
-      var(--glow-lavender, rgba(221, 183, 235, 0.55)),
-      transparent 30rem
-    ),
-    /* =========================================================
-       ORIGINAL ORB #2
-       Gold — unchanged
-       ========================================================= */
-      radial-gradient(
-        circle at var(--orb2-x) var(--orb2-y),
-        var(--glow-gold, rgba(246, 196, 106, 0.3)),
-        transparent 28rem
-      ),
-    /* =========================================================
-       NEW ORB #3
-       Royal blue from the sunrise palette: #4457EE
-       ========================================================= */
-      radial-gradient(
-        circle at var(--orb3-x) var(--orb3-y),
-        var(--glow-blue, rgba(68, 87, 238, 0.26)),
-        transparent 24rem
-      ),
-    /* =========================================================
-       NEW ORB #4
-       Coral from the sunrise palette: #E78A6E
-       ========================================================= */
-      radial-gradient(
-        circle at var(--orb4-x) var(--orb4-y),
-        var(--glow-coral, rgba(231, 138, 110, 0.24)),
-        transparent 23rem
-      ),
-    /* =========================================================
-       NEW ORB #5
-       Periwinkle from the sunrise palette: #A6A3E8
-       ========================================================= */
-      radial-gradient(
-        circle at var(--orb5-x) var(--orb5-y),
-        var(--glow-violet, rgba(166, 163, 232, 0.25)),
-        transparent 25rem
-      ),
-    /* =========================================================
-       MODERN DARK BACKGROUND
-       This is the background.
-       The sunrise gradient is NOT being used here.
-       ========================================================= */
-      linear-gradient(180deg, #151722 0%, #1a1c29 48%, #202331 100%);
-
-  background-attachment: fixed;
+  isolation: isolate;
 
   font-family:
     Inter,
@@ -123,6 +70,48 @@ body {
     sans-serif;
 
   line-height: 1.6;
+}
+
+/* Keep the glow behind the page and sized to the viewport as the page scrolls. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      circle at var(--orb1-x) var(--orb1-y),
+      var(--glow-lavender, rgba(221, 183, 235, 0.55)),
+      transparent 30rem
+    ),
+    radial-gradient(
+      circle at var(--orb2-x) var(--orb2-y),
+      var(--glow-gold, rgba(246, 196, 106, 0.3)),
+      transparent 28rem
+    ),
+    radial-gradient(
+      circle at var(--orb3-x) var(--orb3-y),
+      var(--glow-blue, rgba(68, 87, 238, 0.26)),
+      transparent 24rem
+    ),
+    radial-gradient(
+      circle at var(--orb4-x) var(--orb4-y),
+      var(--glow-coral, rgba(231, 138, 110, 0.24)),
+      transparent 23rem
+    ),
+    radial-gradient(
+      circle at var(--orb5-x) var(--orb5-y),
+      var(--glow-violet, rgba(166, 163, 232, 0.25)),
+      transparent 25rem
+    ),
+    linear-gradient(180deg, #151722 0%, #1a1c29 48%, #202331 100%);
+}
+
+@media print {
+  body::before {
+    display: none;
+  }
 }
 
 img {
